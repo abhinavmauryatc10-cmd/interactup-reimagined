@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>InteractUp – Free public speaking and leadership community</title>
+<meta name="claude:search" content="Redesigned website for InteractUp, a free public speaking, debate and leadership community for students, professionals and founders across India. Visitors try a 30-second speaker booth with a fluency scorecard, take a three-question quiz to find their circle, browse thirteen initiatives and live project tracks, simulate a certificate streak, and contact the team on WhatsApp. Dark slate design with violet and cyan sound-wave visuals.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="InteractUp is a free public speaking, debate and leadership community for students, professionals and founders across India. Practice, compete, run live projects and lead.">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"InteractUp","url":"https://www.interactup.in","description":"A free public speaking, debate and leadership community for students, professionals and founders in India."}</script>
+<meta property="og:title" content="InteractUp: free public speaking and leadership community"><meta property="og:description" content="Speak, debate, lead and build with 6,000+ members on 45+ campuses."><meta name="theme-color" content="#070b14">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#070b14;--bg2:#0c1322;--card:#101a2e;--ink:#eef2fa;--mute:#8b97b3;--vio:#6f8fff;--cy:#8fd3ff;--line:#1d2842;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:calc(70px + env(safe-area-inset-top,0px))}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 "DM Sans",system-ui,sans-serif}
+h1,h2,h3{font-family:"Bricolage Grotesque","DM Sans",system-ui,sans-serif;margin:0;line-height:1.05}
+a{color:inherit}:focus-visible{outline:3px solid var(--cy);outline-offset:3px}
+.w{max-width:1120px;margin:0 auto;padding:0 22px}
+header{position:fixed;top:env(safe-area-inset-top,0px);left:0;right:0;z-index:30;background:rgba(7,11,20,.8);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+header .w{display:flex;justify-content:space-between;align-items:center;height:64px}
+.logo{font:800 22px "Bricolage Grotesque",sans-serif;text-decoration:none}.logo b{color:var(--cy)}
+nav{display:flex;gap:20px;align-items:center}nav a{text-decoration:none;color:var(--mute);font-size:15px}nav a:hover{color:var(--ink)}
+.btn{display:inline-block;background:#eef2fa;color:#070b14;font:700 16px "DM Sans",sans-serif;padding:13px 24px;border-radius:999px;text-decoration:none;border:0;cursor:pointer}
+.btn.g{background:none;color:var(--ink);border:1.5px solid var(--line)}
+.hero{position:relative;min-height:100svh;display:flex;align-items:center;overflow:hidden;padding-top:70px;background:radial-gradient(60% 55% at 75% 45%,rgba(111,143,255,.16),transparent 70%),radial-gradient(40% 40% at 8% 0%,rgba(143,211,255,.07),transparent 70%)}
+#wave{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
+#pg{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--vio),var(--cy));z-index:40}
+#gl{position:fixed;top:0;left:0;width:400px;height:400px;border-radius:50%;background:radial-gradient(circle,rgba(111,143,255,.10),transparent 65%);pointer-events:none;z-index:0;will-change:transform}
+.mq{overflow:hidden;padding:20px 0;border-bottom:1px solid var(--line)}.mqt{display:flex;width:max-content;animation:mqa 60s linear infinite;font:600 30px "Bricolage Grotesque",sans-serif}.mqt span{color:transparent;-webkit-text-stroke:1px #2c3a5e;white-space:nowrap;padding-right:46px}@keyframes mqa{to{transform:translateX(-50%)}}
+.dk{background:rgba(10,16,30,.84)}
+.fab{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:35;box-shadow:0 8px 30px rgba(34,211,238,.35)}
+details{border-bottom:1px solid var(--line);padding:18px 0;max-width:760px}summary{cursor:pointer;font:700 20px "Bricolage Grotesque",sans-serif;list-style:none}summary::-webkit-details-marker{display:none}summary::after{content:"+";float:right;color:var(--cy)}details[open] summary::after{content:"−"}details p{color:var(--mute);margin:10px 0 0}
+#out{white-space:pre-wrap;background:var(--bg);border-radius:14px;padding:18px;min-height:200px;color:var(--ink);font-size:15.5px}.cit{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center}#map{width:100%;max-height:520px}
+.pd{animation:pl 2.6s infinite;transform-box:fill-box;transform-origin:center}@keyframes pl{0%{transform:scale(1);opacity:.8}100%{transform:scale(3.4);opacity:0}}
+.arc{stroke-dasharray:5 7;animation:dsh 3s linear infinite}@keyframes dsh{to{stroke-dashoffset:-48}}
+@media(max-width:780px){.cit{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.mqt,.pd,.arc{animation:none}}
+.hero .w{position:relative}
+.hero h1{font-size:clamp(38px,7vw,84px);font-weight:700;letter-spacing:-.035em;line-height:1.02;max-width:15ch}
+.hero p{max-width:54ch;color:var(--mute);font-size:19px;margin:22px 0 28px}
+.row{display:flex;gap:12px;flex-wrap:wrap}
+section{padding:112px 0;background:rgba(7,11,20,.5)}main{position:relative;z-index:1}
+.rv{opacity:0;transform:translateY(28px);transition:opacity .9s ease,transform .9s ease}.rv.in{opacity:1;transform:none}.card.rv.in{transition:transform .15s}
+#intro{position:fixed;inset:0;z-index:100;background:#070b14;display:grid;place-items:center;transition:opacity .9s ease,visibility .9s}#intro.off{opacity:0;visibility:hidden}#intro b{font:700 clamp(44px,11vw,120px) "Bricolage Grotesque",sans-serif;letter-spacing:-.04em}#intro b span{color:var(--cy)}#intron{color:var(--mute);margin-top:6px;letter-spacing:.2em;font-size:14px}
+.cue{position:absolute;bottom:26px;left:50%;transform:translateX(-50%);color:var(--mute);font-size:12px;letter-spacing:.24em;text-transform:uppercase}
+footer a{display:block;text-decoration:none;margin-top:6px}footer a:hover{color:var(--ink)}
+.skip{position:absolute;left:-999px;top:8px;z-index:200;background:#eef2fa;color:#070b14;padding:10px 16px;border-radius:8px;font-weight:700}.skip:focus{left:8px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));margin-top:38px}.steps div{border-left:2px solid var(--vio);padding:6px 22px 20px}.steps h3{font-size:21px;margin-bottom:6px}.steps p{margin:0;color:var(--mute);font-size:15px}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}#intro{display:none}}.alt{background:rgba(12,19,34,.82)}
+h2{font-size:clamp(30px,4.6vw,50px);font-weight:700;letter-spacing:-.03em;max-width:20ch}
+.lead{color:var(--mute);max-width:58ch;margin:14px 0 0}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.stats div{padding:26px 20px}.stats b{display:block;font:800 42px "Bricolage Grotesque",sans-serif;color:var(--cy)}.stats span{color:var(--mute);font-size:14.5px}
+.booth{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:34px}
+.box{background:rgba(16,26,46,.5);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(143,211,255,.14);border-radius:22px;padding:28px}
+.topic{font:700 26px "Bricolage Grotesque",sans-serif;min-height:64px}
+.bar{height:8px;background:var(--line);border-radius:9px;margin:18px 0;overflow:hidden}.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--vio),var(--cy))}
+.live{min-height:90px;color:var(--mute);font-size:15px;max-height:140px;overflow:auto}
+textarea{width:100%;font:inherit;background:var(--bg);color:var(--ink);border:1.5px solid var(--line);border-radius:12px;padding:12px}
+.score{display:grid;grid-template-columns:1fr 1fr;gap:14px}.score div{background:var(--bg);border-radius:14px;padding:16px}.score b{font:800 34px "Bricolage Grotesque",sans-serif;display:block;color:var(--vio)}.score span{font-size:13.5px;color:var(--mute)}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:26px 0 20px}
+.chips button,.opt{font:500 15px "DM Sans",sans-serif;color:var(--mute);background:transparent;border:1.5px solid var(--line);padding:9px 18px;border-radius:999px;cursor:pointer}
+.chips button[aria-pressed=true],.opt[aria-pressed=true]{background:var(--vio);color:#12082e;border-color:var(--vio);font-weight:700}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:16px}
+.card{background:rgba(16,26,46,.5);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(143,211,255,.14);border-radius:16px;padding:26px}
+.card h3{font-size:22px;margin:8px 0}.card p{margin:0;color:var(--mute);font-size:15px}.tag{font-size:13px;color:var(--cy);font-weight:700}
+.proj{display:grid;grid-template-columns:1fr 1.2fr;gap:24px;margin-top:30px}
+.plist button{display:block;width:100%;text-align:left;background:none;border:0;border-left:3px solid var(--line);color:var(--mute);font:500 17px "DM Sans",sans-serif;padding:14px 18px;cursor:pointer}
+.plist button[aria-selected=true]{border-color:var(--cy);color:var(--ink);background:var(--card)}
+.q{margin:22px 0}.q h3{font-size:22px;margin-bottom:10px}.res{margin-top:24px;display:none}
+.sim{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0}.feed{color:var(--mute);font-size:14.5px;min-height:60px}
+.lv{font:800 30px "Bricolage Grotesque",sans-serif;color:var(--cy)}
+.ben{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:0;margin-top:30px}
+.ben div{border-left:2px solid var(--vio);padding:6px 20px 18px}.ben h3{font-size:20px;margin-bottom:4px}.ben p{margin:0;color:var(--mute);font-size:15px}
+form{display:grid;gap:12px;max-width:520px;margin-top:26px}label{display:grid;gap:5px;font-size:14px;color:var(--mute)}
+input,select{font:inherit;background:var(--bg);color:var(--ink);border:1.5px solid var(--line);border-radius:12px;padding:12px}
+footer{padding:30px 0;border-top:1px solid var(--line);color:var(--mute);font-size:14px}footer .w{display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px}
+@media(max-width:780px){nav a:not(.btn){display:none}.booth,.proj{grid-template-columns:1fr}section{padding:66px 0}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#top">Skip to content</a><div id="pg"></div><div id="gl"></div><div id="intro"><div style="text-align:center"><b>Interact<span>Up</span></b><div id="intron">0%</div></div></div><header><div class="w"><a class="logo" href="#top">Interact<b>Up</b></a><nav aria-label="Primary"><a href="#booth">Speaker Booth</a><a href="#initiatives">Initiatives</a><a href="#circle">Find your circle</a><a href="#colleges">Colleges</a><a class="btn" href="#join">Join free</a></nav></div></header>
+<main id="top">
+<div class="hero"><canvas id="wave" aria-hidden="true"></canvas><div class="w">
+<h1>You don’t have to be great to start.</h1>
+<p>InteractUp is a free community where students, professionals and founders beat stage fear, practice debates and impromptu speaking, and take on live industry projects.</p>
+<div class="row"><a class="btn" href="#booth">Try the 30-second booth</a><a class="btn g" href="#join">Join the community</a><button class="btn g" id="orbmic">Let the journey hear you</button></div></div><div class="cue">Scroll to travel</div></div>
+<div class="w"><div class="stats"><div><b>6,000+</b><span>community members</span></div><div><b>45+</b><span>campus chapters</span></div><div><b>13</b><span>initiatives under one roof</span></div><div><b>100%</b><span>free for members</span></div></div></div>
+
+<div class="mq" aria-hidden="true"><div class="mqt" id="mq"></div></div>
+<section id="story"><div class="w"><h2>Every speaker starts scared.</h2><p class="lead">This is the path our members walk, from the first nervous minute to the stage.</p><div class="steps"><div><h3>1. The shaky first minute</h3><p>You join free and speak for 30 seconds. It feels awkward, and that is normal.</p></div><div><h3>2. The practice circle</h3><p>Weekly fluency batches and Connect Circles give you friendly peers and honest feedback.</p></div><div><h3>3. The challenge</h3><p>Debates, extempore battles and live projects stretch you in front of a real audience.</p></div><div><h3>4. The stage</h3><p>You earn verified certificates, lead a chapter and speak at summits.</p></div></div></div></section>
+<section id="booth"><div class="w"><h2>Speak for 30 seconds. See how you did.</h2>
+<p class="lead">Get a random topic, talk for 30 seconds, and receive a scorecard for pace and filler words. Your browser’s speech recognition does the listening, and nothing is uploaded.</p>
+<div class="booth"><div class="box"><div class="topic" id="topic">Press start to get your topic.</div><canvas id="bars" width="520" height="70" style="width:100%;height:70px" aria-hidden="true"></canvas><div class="bar"><i id="fill"></i></div><div class="live" id="live">Your words will appear here as you speak.</div>
+<div class="row"><button class="btn" id="go">Start 30-second challenge</button></div>
+<div id="manual" style="display:none;margin-top:14px"><label>Microphone not available here. Type what you would say:<textarea id="txt" rows="4"></textarea></label><button class="btn g" id="score" style="margin-top:10px">Score my speech</button></div></div>
+<div class="box"><h3 style="font-size:24px;margin-bottom:16px">Your scorecard</h3><div class="score"><div><b id="s1">–</b><span>fluency score</span></div><div><b id="s2">–</b><span>pace, words per minute</span></div><div><b id="s3">–</b><span>filler words</span></div><div><b id="s4">–</b><span>words spoken</span></div></div><p id="tip" class="lead" style="font-size:15px">Aim for 110 to 150 words per minute with few fillers.</p></div></div></div></section>
+
+<section id="initiatives" class="alt"><div class="w"><h2>Thirteen initiatives. One community.</h2><div class="chips" id="chips"></div><div class="grid" id="grid"></div></div></section>
+
+<section id="campuses" class="dk"><div class="w"><div class="cit"><div><h2>One network across India.</h2><p class="lead">From Delhi NCR to tier-2 and tier-3 hubs, 6,000+ members on 45+ campuses speak, compete and run live projects together. Watch the connections move.</p><p class="lead" style="font-size:13px">Illustrative map. Labeled cities are the live project hubs.</p></div><svg id="map" viewBox="0 0 400 440" role="img" aria-label="Network map of InteractUp cities across India"></svg></div></div></section>
+<section id="projects"><div class="w"><h2>Live projects beyond the textbook.</h2><p class="lead">Vetted student cohorts run on-ground assignments for companies across Indian cities.</p>
+<div class="proj"><div class="plist" id="plist" role="tablist"></div><div class="box" id="pbox" aria-live="polite"></div></div></div></section>
+
+<section id="circle" class="alt"><div class="w"><h2>Find your circle in three questions.</h2><div id="quiz"></div><div class="box res" id="res"></div></div></section>
+
+<section id="streak"><div class="w"><h2>Win. Lose. Keep your level.</h2><p class="lead">Losing never resets your rank. Your next win resumes your streak, and every certificate carries a verification ID for your CV.</p>
+<div class="box" style="margin-top:28px;max-width:560px"><div class="lv" id="lvl">Newcomer</div><div id="stk" style="color:var(--mute)">Win streak: 0</div><div class="sim"><button class="btn" id="win">Win a match</button><button class="btn g" id="lose">Lose a match</button><button class="btn g" id="rst">Reset</button></div><div class="feed" id="feed">Try it: win a few matches in a row.</div></div></div></section>
+
+<section id="post" class="dk"><div class="w"><h2>Turn your win into a LinkedIn post.</h2><p class="lead">Choose what you achieved, add one sentence in your own words, and get a post ready to copy.</p><div class="booth"><div class="box"><form id="pf" style="margin:0"><label>What did you achieve?<select id="ach"><option>Completed a weekly Fluency Debate session</option><option>Unlocked a verified Streak certificate</option><option>Solved a corporate case study challenge</option><option>Pitched a startup idea at the Start-Up Group</option><option>Spoke at an InteractUp event</option></select></label><label>Describe it in one sentence<input id="one" placeholder="I spoke for the first time without notes."></label><button class="btn" type="submit">Write my post</button></form></div><div class="box"><div id="out" aria-live="polite">Your post will appear here.</div><div class="row" style="margin-top:14px"><button class="btn g" id="cp" type="button">Copy post</button></div></div></div></div></section>
+<section id="colleges" class="alt"><div class="w"><h2>Open an InteractUp chapter on your campus.</h2><p class="lead">Colleges across every stream get competitions, live projects, internships and international exposure for their students.</p>
+<div class="ben"><div><h3>Campus competitions</h3><p>Build soft skills and leadership.</p></div><div><h3>R&amp;D collaboration</h3><p>Deploy proven student-support methods.</p></div><div><h3>Live projects</h3><p>Industry work brought to your campus.</p></div><div><h3>Internships</h3><p>Pathways fitted to your students’ streams.</p></div><div><h3>International delegation</h3><p>Monthly global meets for selected students.</p></div><div><h3>Immersion programs</h3><p>Including the New Delhi Edition.</p></div></div></div></section>
+
+<section id="faq" class="dk"><div class="w"><h2>Questions people ask first.</h2><div style="margin-top:24px"><details><summary>How do I practice public speaking for free?</summary><p>Start with the 30-second Speaker Booth, then join weekly fluency batches, debates and extempore battles. All of it is free for members.</p></details><details><summary>Can I join from outside India?</summary><p>Yes. InteractUp International runs online monthly meets, so students and professionals anywhere can speak and network across time zones.</p></details><details><summary>Does it help with stage fear?</summary><p>Peer-led Connect Circles and progressive speaking rounds, such as JAM, debate and storytelling, help you build confidence step by step.</p></details><details><summary>How can a college or company partner with us?</summary><p>Colleges can open an official chapter. Companies can run live projects, audits, research and branded competitions. Use the form below and we reply by email.</p></details></div></div></section>
+<section id="join"><div class="w"><h2>Say hello. We reply by email.</h2><p class="lead">Pick who you are, write one line, and send it by Gmail or WhatsApp in one tap.</p>
+<form id="f"><label>Your name<input id="n" required></label><label>I am a<select id="r"><option>Student</option><option>College</option><option>Company</option><option>Working professional</option><option>Founder</option></select></label><label>What do you want to do?<input id="m" placeholder="Join a debate circle, open a chapter, run a project"></label><button class="btn" type="submit">Prepare my message</button></form></div></section>
+<section id="cta" class="dk" style="text-align:center"><div class="w"><h2 style="margin:0 auto">Your first 30 seconds are free.</h2><p class="lead" style="margin:16px auto 28px">Join 6,000+ students and professionals who stopped waiting to feel ready.</p><div class="row" style="justify-content:center"><a class="btn" href="#join">Join the community</a><a class="btn g" href="#booth">Try the booth first</a></div></div></section>
+<a class="btn fab" aria-label="Chat on WhatsApp" href="https://wa.me/918935018807?text=Hi%20InteractUp">Chat on WhatsApp</a></main>
+<footer><div class="w" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:30px"><div><a class="logo" href="#top">Interact<b>Up</b></a><p style="margin:10px 0 0;max-width:34ch">A free community for speaking, debating and leading. Built for the InteractUp Nexus National Hackathon.</p></div><div><b style="color:var(--ink)">Explore</b><a href="#booth">Speaker Booth</a><a href="#initiatives">Initiatives</a><a href="#projects">Live projects</a><a href="#faq">FAQ</a></div><div><b style="color:var(--ink)">Connect</b><a href="https://www.interactup.in">interactup.in</a><a href="#join">Contact us</a><span style="display:block;margin-top:6px">© 2026 InteractUp</span></div></div></footer>
+<script>
+/* ===== EDIT CONTENT HERE ===== */
+const WA="918935018807",EM="abhinavmauryatc10@gmail.com";
+const INI=[["Soft Skills & Stage","Core Student Community","Mock interviews, national speaking competitions and peer learning for every stream."],["Soft Skills & Stage","Fluency & Weekend Sessions","Weekly fluency batches, impromptu debates and interpersonal skill circles."],["Soft Skills & Stage","Theatre Group","Acting, storytelling and scriptwriting for natural stage presence."],["Hard Skills & Careers","InteractUp Professionals","Cross-industry meetups for jobs, referrals and career moves."],["Hard Skills & Careers","Mind Nutrients","Peer sessions on valuations, AI tools and business strategy."],["Hard Skills & Careers","LinkedIn Personal Branding","Profile fixes, CV reviews and organic reach growth."],["Execution & Startups","Live Projects","Multi-city audits, market research and corporate collaborations."],["Execution & Startups","Blueprint Syndicate","Design business models and test new ideas live."],["Execution & Startups","Start-Up Group","Funding expos, pitch arenas and founder networking."],["Soft Skills & Stage","InspireTalk","Founders and industry leaders share candid playbooks."],["Wellness & Global","Connect Circle","Supportive peer circles where strangers become friends."],["Wellness & Global","InteractUp Social","School and community drives that support education."],["Wellness & Global","InteractUp International","Monthly youth conferences with delegates from other countries."]];
+const PROJ=[["Mystery Audit","Customer experience evaluations, branch service checks and compliance reporting across Delhi NCR, Mumbai, Bengaluru, Pune, Kolkata and tier-2 and tier-3 hubs."],["Fixed Asset Audit","Physical asset verification, tagging and location reconciliation."],["Stock Audit","Warehouse and retail physical inventory verification."],["Market and Youth Research","Field surveys, retail checks and youth consumer insights."],["Campus Activation","Outreach, product launches and awareness drives on 45+ campuses."],["Corporate Collaborations","Custom collaborations, case leagues and managed competitions."]];
+const TOPICS=["Describe your favourite place without naming it.","Convince us that mornings are better than nights.","A day when your phone has no battery.","Why should everyone learn to cook?","Sell a pen to a stranger in 30 seconds.","Your best advice for a first-year student.","If you ran your college for one day…","Is failing the fastest way to learn?"];
+/* ===== Wave hero ===== */
+/* 3D voice orb: reacts to pointer and to your microphone */
+(()=>{const c=document.getElementById("wave"),x=c.getContext("2d"),rs=matchMedia("(prefers-reduced-motion:reduce)").matches;
+let W,H,t=0,px=0,py=0;const P=[],N=1100,SAT=["Students","Colleges","Professionals","Founders"];window.VOL=0;
+for(let i=0;i<N;i++){const y=1-2*(i+.5)/N,r=Math.sqrt(1-y*y),a=i*2.39996;P.push([Math.cos(a)*r,y,Math.sin(a)*r])}
+function s(){const r=c.getBoundingClientRect(),d=devicePixelRatio||1;W=r.width;H=r.height;c.width=W*d;c.height=H*d;x.setTransform(d,0,0,d,0,0)}
+addEventListener("pointermove",e=>{px=e.clientX/innerWidth-.5;py=e.clientY/innerHeight-.5});
+function f(){x.clearRect(0,0,W,H);const wide=W>800,cx=wide?W*.72:W*.5,cy=wide?H*.5:H*.76,R=wide?Math.min(W*.2,H*.3):Math.min(W*.3,H*.15);
+const ay=t*.25+px*1.6,ax=py*1.1,ca=Math.cos(ay),sa=Math.sin(ay),cb=Math.cos(ax),sb=Math.sin(ax),v=window.VOL;
+for(const p of P){let X=p[0],Y=p[1],Z=p[2];const k=1+Math.sin(Y*5+t*2.2+X*2)*(.05+v*.5);X*=k;Y*=k;Z*=k;
+const x1=X*ca+Z*sa,z1=-X*sa+Z*ca,y1=Y*cb-z1*sb,z2=Y*sb+z1*cb,sc=1/(1.8-z2*.5),sx=cx+x1*R*sc*1.5,sy=cy+y1*R*sc*1.5,d=(z2+1)/2;
+x.fillStyle=`hsla(${205+d*35},70%,${58+d*22}%,${.2+d*.7})`;x.fillRect(sx,sy,1.2+d*1.8,1.2+d*1.8)}
+x.strokeStyle="rgba(143,211,255,.18)";x.beginPath();x.ellipse(cx,cy-R*.2,R*1.85,R*.5,0,0,7);x.stroke();
+x.font='500 14px "DM Sans",sans-serif';x.textAlign="center";
+SAT.forEach((n,i)=>{const a=t*.5+i*Math.PI/2,sx=cx+Math.cos(a)*R*1.85,sy=cy-R*.2+Math.sin(a)*R*.5,dp=(Math.sin(a)+1)/2;
+x.globalAlpha=.35+dp*.65;x.fillStyle="#8fd3ff";x.beginPath();x.arc(sx,sy,4+dp*3,0,7);x.fill();x.fillStyle="#f1f4ff";x.fillText(n,sx,sy-12);x.globalAlpha=1});
+if(!rs)t+=.012;requestAnimationFrame(f)}
+(()=>{const c=document.getElementById("wave"),x=c.getContext("2d"),rs=matchMedia("(prefers-reduced-motion:reduce)").matches;
+let W,H,t=0,px=0,py=0,sp=0;const L=9000,M=innerWidth<800?520:1000,P=[],ST=["Start","Speak","Connect","Compete","Lead"];
+for(let i=0;i<M;i++)P.push([Math.random()*6.283,150+Math.random()*520,Math.random()*L,Math.random()]);
+function rz(){const d=Math.min(devicePixelRatio||1,2);W=innerWidth;H=innerHeight;c.width=W*d;c.height=H*d;x.setTransform(d,0,0,d,0,0)}
+addEventListener("resize",rz);rz();addEventListener("pointermove",e=>{px=e.clientX/W-.5;py=e.clientY/H-.5});
+const path=z=>[Math.sin(z*.0007)*260+Math.sin(z*.0019)*70,Math.cos(z*.0005)*170];
+function fr(){x.clearRect(0,0,W,H);const mx=Math.max(1,document.documentElement.scrollHeight-H);sp+=(scrollY/mx-sp)*.07;
+const cam=sp*L*.8+(rs?0:t*40),v=window.VOL||0,o=path(cam),cx=W/2-px*60,cy=H*.5-py*40,F=H*.95;
+const pr=(X,Y,Z)=>{const d=((Z-cam)%L+L)%L;if(d<30)return null;const p=path(cam+d),s=F/d;return[cx+(X+p[0]-o[0])*s,cy+(Y+p[1]-o[1])*s,s,d]};
+const g=x.createRadialGradient(cx,cy,0,cx,cy,H*.45);g.addColorStop(0,`rgba(190,225,255,${.16+v*.3})`);g.addColorStop(1,"rgba(7,11,20,0)");x.fillStyle=g;x.fillRect(0,0,W,H);
+for(const p of P){const q=pr(Math.cos(p[0])*p[1]*(1+v*.4),Math.sin(p[0])*p[1]*(1+v*.4),p[2]);if(!q)continue;const a=Math.max(0,1-q[3]/4200);x.fillStyle=`rgba(${170+p[3]*60|0},${210+p[3]*30|0},255,${a*.9})`;const z=Math.min(4,q[2]*3.2+.4);x.fillRect(q[0],q[1],z,z)}
+x.lineWidth=1.2;x.font='600 15px "DM Sans",sans-serif';x.textAlign="center";
+for(let k=0;k<L/700;k++){const z=k*700,st=k%3===0,R=(st?420:330)*(1+v*.25),q0=pr(0,0,z);if(!q0)continue;const a=Math.max(0,1-q0[3]/4600)*(st?.9:.35);if(a<.02)continue;
+x.strokeStyle=`rgba(143,211,255,${a})`;x.beginPath();for(let j=0;j<=48;j++){const an=j/48*6.283,q=pr(Math.cos(an)*R,Math.sin(an)*R,z);if(!q)break;j?x.lineTo(q[0],q[1]):x.moveTo(q[0],q[1])}x.stroke();
+if(st&&q0[3]>400&&q0[3]<2600){x.fillStyle=`rgba(238,242,250,${a})`;x.fillText(ST[(k/3|0)%ST.length],q0[0],q0[1]-R*q0[2]-10)}}
+if(!rs)t+=.016;requestAnimationFrame(fr)}
+fr()})();
+let on=false;window.listen=async()=>{if(on)return;try{const st=await navigator.mediaDevices.getUserMedia({audio:true}),AC=window.AudioContext||window.webkitAudioContext,ctx=new AC(),an=ctx.createAnalyser();an.fftSize=128;ctx.createMediaStreamSource(st).connect(an);const buf=new Uint8Array(an.frequencyBinCount);window.AN={an,buf};on=true;
+(function L(){an.getByteFrequencyData(buf);let q=0;for(const b of buf)q+=b;window.VOL=Math.min(1,q/buf.length/90);requestAnimationFrame(L)})()}catch(e){}};
+const b=document.getElementById("orbmic");b.onclick=async()=>{b.textContent="Listening… say something";await window.listen()}})();
+/* live mic bars in the booth */
+(()=>{const c=document.getElementById("bars"),x=c.getContext("2d");let t=0;(function f(){x.clearRect(0,0,520,70);const A=window.AN;if(A)A.an.getByteFrequencyData(A.buf);
+for(let i=0;i<48;i++){const v=A?A.buf[i%A.buf.length]/255:.08+.05*Math.sin(t+i*.5);const h=4+v*64;x.fillStyle=i%2?"#8fd3ff":"#6f8fff";x.fillRect(i*11,35-h/2,6,h)}t+=.06;requestAnimationFrame(f)})()})();
+/* ===== Speaker booth ===== */
+(()=>{const $=i=>document.getElementById(i),SR=window.SpeechRecognition||window.webkitSpeechRecognition;let rec,tm,txt="",run=false;
+const FILL=/\b(um+|uh+|erm|like|basically|actually|you know|so yeah)\b/gi;
+function score(text,sec){const w=(text.trim().match(/\S+/g)||[]).length,fl=(text.match(FILL)||[]).length,wpm=Math.round(w/(sec/60));
+const fs=Math.max(0,Math.min(100,Math.round(100-fl*6-Math.abs(wpm-130)/3)));
+$("s1").textContent=w?fs:"–";$("s2").textContent=w?wpm:"–";$("s3").textContent=fl;$("s4").textContent=w;
+$("tip").textContent=!w?"We didn’t catch any words. Check your microphone and try again.":fl>3?"Pause silently instead of saying fillers. A quiet beat sounds confident.":wpm>160?"Slow down a little. Let key words land.":wpm<100?"Speak a bit faster and keep your energy up.":"Strong pace and clean delivery. Try a harder topic next."}
+function end(){clearInterval(tm);run=false;try{rec&&rec.stop()}catch(e){}$("go").textContent="Try again";$("fill").style.width="100%";score(txt||$("live").textContent.replace("Your words will appear here as you speak.",""),30)}
+$("go").onclick=()=>{if(run)return;window.listen&&window.listen();$("topic").textContent=TOPICS[Math.random()*TOPICS.length|0];txt="";$("live").textContent="Listening…";$("manual").style.display="none";
+if(!SR){$("manual").style.display="block";$("live").textContent="Speech recognition isn’t supported in this browser.";return}
+try{rec=new SR();rec.continuous=true;rec.interimResults=true;rec.lang="en-IN";
+rec.onresult=e=>{let s="";for(const r of e.results)s+=r[0].transcript+" ";txt=s;$("live").textContent=s};
+rec.onerror=()=>{if(run){clearInterval(tm);run=false;$("manual").style.display="block";$("live").textContent="Microphone blocked. Type your speech below instead.";$("go").textContent="Try again"}};
+rec.start();run=true;$("go").textContent="Speaking…";let el=0;$("fill").style.width="0";
+tm=setInterval(()=>{el++;$("fill").style.width=el/30*100+"%";if(el>=30)end()},1000)}catch(e){$("manual").style.display="block"}};
+$("score").onclick=()=>{score($("txt").value,30)}})();
+/* ===== Initiatives ===== */
+(()=>{const cats=["All",...new Set(INI.map(i=>i[0]))],ch=document.getElementById("chips"),g=document.getElementById("grid");
+function d(c){[...ch.children].forEach(b=>b.setAttribute("aria-pressed",b.textContent===c));g.innerHTML=INI.filter(i=>c==="All"||i[0]===c).map(i=>`<article class="card"><span class="tag">${i[0]}</span><h3>${i[1]}</h3><p>${i[2]}</p></article>`).join("")}
+cats.forEach(c=>{const b=document.createElement("button");b.textContent=c;b.onclick=()=>d(c);ch.appendChild(b)});d("All")})();
+/* ===== Live projects ===== */
+(()=>{const l=document.getElementById("plist"),b=document.getElementById("pbox");
+function s(i){[...l.children].forEach((x,j)=>x.setAttribute("aria-selected",i===j));b.innerHTML=`<h3 style="font-size:28px;margin-bottom:10px">${PROJ[i][0]}</h3><p style="color:var(--mute);margin:0 0 18px">${PROJ[i][1]}</p><a class="btn g" href="https://wa.me/${WA}?text=${encodeURIComponent("Hi InteractUp, I’d like to know about "+PROJ[i][0]+" collaboration.")}">Ask about this track</a>`}
+PROJ.forEach((p,i)=>{const e=document.createElement("button");e.role="tab";e.textContent=p[0];e.onclick=()=>s(i);l.appendChild(e)});s(0)})();
+/* ===== Find your circle quiz ===== */
+(()=>{const Q=[["What is your current profile?",["Student","Founder","Working professional","Creative or artist"]],["What matters most right now?",["Stage fear and fluency","Personal branding","Friends and support","Casework and analysis","Pitching a startup"]],["How much time can you give?",["Active every week","Every two weeks","Weekends only"]]];
+const MAP={"Stage fear and fluency":["Fluency & Weekend Sessions","Core Student Community"],"Personal branding":["LinkedIn Personal Branding","InspireTalk"],"Friends and support":["Connect Circle","InteractUp Social"],"Casework and analysis":["Mind Nutrients","Live Projects"],"Pitching a startup":["Start-Up Group","Blueprint Syndicate"]};
+const PF={"Student":"Core Student Community","Founder":"Start-Up Group","Working professional":"InteractUp Professionals","Creative or artist":"Theatre Group"};
+const a=[],qz=document.getElementById("quiz"),rs=document.getElementById("res");
+Q.forEach((q,i)=>{const d=document.createElement("div");d.className="q";d.innerHTML=`<h3>${i+1}. ${q[0]}</h3><div class="chips" style="margin:0"></div>`;q[1].forEach(o=>{const b=document.createElement("button");b.className="opt";b.textContent=o;b.setAttribute("aria-pressed","false");b.onclick=()=>{[...d.querySelectorAll(".opt")].forEach(x=>x.setAttribute("aria-pressed",x===b));a[i]=o;if(a.length===3&&a.every(Boolean))show()};d.lastChild.appendChild(b)});qz.appendChild(d)});
+function show(){const names=[...new Set([PF[a[0]],...MAP[a[1]]])],cm={"Active every week":"Join the weekly sessions.","Every two weeks":"Pick the bi-weekly workshops and panels.","Weekends only":"Start with weekend debates."}[a[2]];
+rs.style.display="block";rs.innerHTML=`<h3 style="font-size:26px;margin-bottom:10px">Your matches</h3>${names.map(n=>{const i=INI.find(x=>x[1]===n);return `<p style="margin:8px 0"><b>${n}.</b> <span style="color:var(--mute)">${i?i[2]:""}</span></p>`}).join("")}<p style="color:var(--cy)">${cm}</p><a class="btn" href="#join">Join free</a>`}})();
+/* ===== Streak simulator ===== */
+(()=>{let s=0,L=0;const N=["Newcomer","Speaker","Debater","Challenger","Orator","Champion"],$=i=>document.getElementById(i);
+function u(m){$("lvl").textContent=N[Math.min(L,N.length-1)];$("stk").textContent="Win streak: "+s;$("feed").textContent=m}
+$("win").onclick=()=>{s++;if(s%2===0){L++;u("Level up. Your certificate now has a verification ID.")}else u("Win recorded. One more for the next level.")};
+$("lose").onclick=()=>u("Loss recorded. Your level stays at "+N[Math.min(L,N.length-1)]+", and your next win resumes the streak.");
+$("rst").onclick=()=>{s=0;L=0;u("Simulator reset.")}})();
+/* ===== Marquee, counters, progress, glow, map ===== */
+document.getElementById("mq").innerHTML=[...INI,...INI].map(i=>`<span>${i[1]}</span>`).join("");
+addEventListener("scroll",()=>{document.getElementById("pg").style.width=scrollY/(document.documentElement.scrollHeight-innerHeight)*100+"%"},{passive:true});
+addEventListener("pointermove",e=>{document.getElementById("gl").style.transform=`translate(${e.clientX-200}px,${e.clientY-200}px)`});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;io.unobserve(e.target);const el=e.target,tx=el.textContent,n=parseInt(tx.replace(/,/g,"")),suf=tx.replace(/[\d,]/g,"");let k=0;const id=setInterval(()=>{k+=.05;const v=Math.round(n*Math.min(1,1-Math.pow(1-k,3)));el.textContent=v.toLocaleString("en-IN")+suf;if(k>=1)clearInterval(id)},30)}),{threshold:.6});
+document.querySelectorAll(".stats b").forEach(b=>io.observe(b));
+(()=>{const C=[[126,104,"Delhi NCR"],[67,259,"Mumbai"],[132,359,"Bengaluru"],[81,269,"Pune"],[281,203,"Kolkata"],[107,132],[178,134],[63,196],[145,287],[170,357],[210,170],[240,250]];
+let h="";C.slice(1).forEach(c=>{h+=`<path class="arc" d="M${C[0][0]} ${C[0][1]} Q${(C[0][0]+c[0])/2+30} ${(C[0][1]+c[1])/2-40} ${c[0]} ${c[1]}" fill="none" stroke="#6f8fff" stroke-opacity=".4"/>`});
+C.forEach((c,i)=>{h+=`<circle class="pd" cx="${c[0]}" cy="${c[1]}" r="4" fill="#8fd3ff" style="animation-delay:${i*.3}s"/><circle cx="${c[0]}" cy="${c[1]}" r="${c[2]?5:3}" fill="${c[2]?"#8fd3ff":"#6f8fff"}"/>`;if(c[2])h+=`<text x="${c[0]+9}" y="${c[1]+4}" fill="#f1f4ff" font-size="13" font-family="DM Sans,sans-serif">${c[2]}</text>`});
+document.getElementById("map").innerHTML=h})();
+/* ===== Polish: intro, reveal, tilt, active nav ===== */
+(()=>{const it=document.getElementById("intro"),nn=document.getElementById("intron"),rs=matchMedia("(prefers-reduced-motion:reduce)").matches;let k=0;
+const off=()=>{it.classList.add("off");setTimeout(()=>it.remove(),1000)};
+if(rs)off();else{const id=setInterval(()=>{k+=4;nn.textContent=Math.min(100,k)+"%";if(k>=100){clearInterval(id);setTimeout(off,250)}},40);setTimeout(off,3500)}
+const ro=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");ro.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll("section h2,section .lead,.card,.box,.ben div,details,.stats div,.steps div").forEach(e=>{e.classList.add("rv");ro.observe(e)});
+setTimeout(()=>document.querySelectorAll(".rv").forEach(e=>e.classList.add("in")),6000);
+const g=document.getElementById("grid");
+g.addEventListener("pointermove",e=>{const c=e.target.closest(".card");if(!c)return;const r=c.getBoundingClientRect();c.style.transform=`perspective(700px) rotateX(${((e.clientY-r.top)/r.height-.5)*-8}deg) rotateY(${((e.clientX-r.left)/r.width-.5)*8}deg) translateY(-4px)`});
+g.addEventListener("pointerout",e=>{const c=e.target.closest(".card");if(c)c.style.transform=""});
+const L=[...document.querySelectorAll("nav a[href^='#']:not(.btn)")],S=L.map(a=>document.querySelector(a.getAttribute("href"))).filter(Boolean);
+addEventListener("scroll",()=>{let cur=null;for(const s of S)if(s.getBoundingClientRect().top<160)cur=s.id;L.forEach(a=>a.style.color=a.getAttribute("href")==="#"+cur?"var(--ink)":"")},{passive:true})})();
+/* ===== LinkedIn post builder ===== */
+document.getElementById("pf").onsubmit=e=>{e.preventDefault();const o=document.getElementById("one").value.trim();document.getElementById("out").textContent=`Excited to share a milestone: I ${document.getElementById("ach").value.charAt(0).toLowerCase()+document.getElementById("ach").value.slice(1)}.\n\n${o?o+"\n\n":""}What it taught me: confidence comes from starting before you feel ready.\n\nThank you to the InteractUp community for the practice, feedback and friends.\n\n#InteractUp #PublicSpeaking #Leadership #StudentGrowth`};
+document.getElementById("cp").onclick=async function(){const t=document.getElementById("out").textContent;try{await navigator.clipboard.writeText(t);this.textContent="Copied"}catch(e){this.textContent="Select the text and copy"}setTimeout(()=>this.textContent="Copy post",1800)};
+/* ===== Contact via WhatsApp ===== */
+document.getElementById("f").onsubmit=e=>{e.preventDefault();const t=`Hi InteractUp, I’m ${n.value}, a ${r.value.toLowerCase()}. ${m.value}`;let b=document.getElementById("sent");if(!b){b=document.createElement("div");b.id="sent";b.className="box";b.style.cssText="max-width:520px;margin-top:20px";document.getElementById("f").after(b)}
+const sj=encodeURIComponent("InteractUp enquiry from "+n.value),bd=encodeURIComponent(t);
+b.innerHTML=`<p style="margin:0 0 12px">Your message is ready. Choose how to send it:</p><div class="row"><a class="btn" target="_blank" rel="noopener" href="https://mail.google.com/mail/?view=cm&to=${EM}&su=${sj}&body=${bd}">Open Gmail</a><a class="btn g" target="_blank" rel="noopener" href="https://wa.me/${WA}?text=${bd}">WhatsApp</a><button class="btn g" type="button" id="cpm">Copy message</button></div><p id="msg" style="color:var(--mute);font-size:14px;margin:12px 0 0"></p>`;
+document.getElementById("msg").textContent="To: "+EM+". "+t;
+document.getElementById("cpm").onclick=async function(){try{await navigator.clipboard.writeText(t);this.textContent="Copied"}catch(x){this.textContent="Copy from the text below"}};};
+</script>
+</body>
+</html>
